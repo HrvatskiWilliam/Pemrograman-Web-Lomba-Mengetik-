@@ -1,10 +1,5 @@
-
 <?php
-require 'includes/config.php';
-
-$_SESSION = [];
+require_once 'config/db.php';
 session_destroy();
-
 header('Location: index.php');
 exit;
-?>
