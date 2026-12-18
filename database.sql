@@ -1,6 +1,6 @@
 -- Database: coba_balap
-CREATE DATABASE IF NOT EXISTS coba_balap;
-USE coba_balap;
+-- CREATE DATABASE IF NOT EXISTS coba_balap;
+-- USE coba_balap;
 
 -- Table users
 CREATE TABLE IF NOT EXISTS users (

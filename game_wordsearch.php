@@ -65,8 +65,8 @@ $nama = $_SESSION['nama'] ?? 'Guest';
   .car-holder{position:absolute;bottom:4px;left:0;transition:left .3s ease;}
   .finish{position:absolute;right:0;top:0;bottom:0;width:14px;background:repeating-conic-gradient(#fafafa 0% 25%, #111 0% 50%) 0 0/14px 14px;border-left:2px solid #fafafa;}
   .ws-layout{display:flex;gap:22px;flex-wrap:wrap;align-items:flex-start;}
-  #grid{display:grid;grid-template-columns:repeat(10,44px);gap:6px;user-select:none;touch-action:none;}
-  .cell{width:44px;height:44px;display:flex;align-items:center;justify-content:center;background:#1f2833;border:2px solid var(--blue);border-radius:8px;font-weight:900;font-size:18px;color:#fafafa;cursor:pointer;}
+  #grid{display:grid;grid-template-columns:repeat(10,44px);gap:12px;padding:6px;user-select:none;touch-action:none;}
+  .cell{width:44px;height:44px;display:flex;align-items:center;justify-content:center;background:#1f2833;border:2px solid var(--blue);border-radius:10px;font-weight:900;font-size:18px;color:#fafafa;cursor:pointer;}
   .cell.selected{background:var(--orange);color:#111;border-color:var(--orange);}
   .cell.found{background:linear-gradient(135deg,#ff1e27,#b3000c);border-color:var(--orange);color:#fff;}
   #wordList{list-style:none;padding:0;margin:0;min-width:160px;}
@@ -77,7 +77,7 @@ $nama = $_SESSION['nama'] ?? 'Guest';
   .result-grid div{background:#0b0c10;border:2px solid var(--blue);border-radius:8px;padding:10px;}
   .result-grid span{display:block;color:#9fb4c8;font-size:12px;letter-spacing:1px;}
   .result-grid b{color:var(--orange);font-size:20px;}
-  @media (max-width:560px){ #grid{grid-template-columns:repeat(10,32px);} .cell{width:32px;height:32px;font-size:14px;} }
+  @media (max-width:560px){ #grid{grid-template-columns:repeat(10,30px);gap:7px;} .cell{width:30px;height:30px;font-size:13px;} }
 </style>
 </head>
 <body>
